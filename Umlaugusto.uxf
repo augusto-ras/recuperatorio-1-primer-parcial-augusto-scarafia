@@ -1,0 +1,35 @@
+<diagram program="umletino" version="15.1"><zoom_level>10</zoom_level><element><id>UMLClass</id><coordinates><x>473</x><y>100</y><w>150</w><h>120</h></coordinates><panel_attributes>/AbstractClass/
+VehiculoTransporte
+-
+patente( string )
+capacidad ( int )
+empresa ( string )</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>343</x><y>340</y><w>130</w><h>150</h></coordinates><panel_attributes>Colectivo
+-
+capacidad(int) = 40
+empresa = metro bus 
+costo =$690</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>493</x><y>360</y><w>190</w><h>150</h></coordinates><panel_attributes>Tren
+-
+capacidad(int)=500
+empresa = TrasporteEnmasaink
+costo =$900
+
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>723</x><y>380</y><w>150</w><h>150</h></coordinates><panel_attributes>Subte
+-
+capacidad(int)=300
+empresa = Mitsumbi
+costo = $720</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLInterface</id><coordinates><x>903</x><y>50</y><w>320</w><h>100</h></coordinates><panel_attributes>Pasaje
+--
+calcularCostoFinal()= costo base:int * el descuento:int 
+</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1403</x><y>320</y><w>100</w><h>50</h></coordinates><panel_attributes>PasajeComun
+-
+paga normal: no afecta el precio base </panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1463</x><y>150</y><w>270</w><h>60</h></coordinates><panel_attributes>PasajeEstudiante
+-
+paga el 50% de la base:  precio base * 50%</panel_attributes><additional_attributes></additional_attributes></element><element><id>UMLClass</id><coordinates><x>1483</x><y>240</y><w>240</w><h>50</h></coordinates><panel_attributes>PasajeJubilado
+-
+paga el 25% de la base: precio base * 25%</panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1243</x><y>70</y><w>240</w><h>100</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;220;80</additional_attributes></element><element><id>Relation</id><coordinates><x>1243</x><y>100</y><w>260</w><h>160</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;240;140</additional_attributes></element><element><id>Relation</id><coordinates><x>1233</x><y>110</y><w>190</w><h>230</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;10;170;210</additional_attributes></element><element><id>Relation</id><coordinates><x>433</x><y>210</y><w>80</w><h>150</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;130;60;10</additional_attributes></element><element><id>Relation</id><coordinates><x>563</x><y>210</y><w>30</w><h>170</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>10;150;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>613</x><y>210</y><w>140</w><h>190</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>120;170;10;10</additional_attributes></element><element><id>UMLClass</id><coordinates><x>953</x><y>320</y><w>440</w><h>120</h></coordinates><panel_attributes>/Menu/
+-
+Registrar un nuevo viaje (solicitando datos por consola): se agrega a la lista 
+Mostrar todos los viajes realizados: printnl de la lista
+Ordenar los viajes por costo: burbujeo por orden del costo(int) mas grande 
+Ordenar los viajes por nombre de pasajero
+Mostrar el total recaudado: se suma todos los costos(int) en la lista </panel_attributes><additional_attributes></additional_attributes></element><element><id>Relation</id><coordinates><x>1113</x><y>120</y><w>50</w><h>220</h></coordinates><panel_attributes>lt=&lt;&lt;-</panel_attributes><additional_attributes>30;200;10;10</additional_attributes></element><element><id>Relation</id><coordinates><x>603</x><y>70</y><w>280</w><h>110</h></coordinates><panel_attributes>lt=&lt;&lt;.</panel_attributes><additional_attributes>260;10;10;90</additional_attributes></element></diagram>
